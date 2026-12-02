@@ -1,10 +1,15 @@
 
 ## ***Intro to Spectroscopy*** fall/winter 2026 seminar
-*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 2. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
+*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Aug 10, 2026) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
-![](barospection.png) 
 
-### [Add yourself to the waitlist for this Seminar](https://boyce-astro.org/spectroscopy-sign-up/) ***Class Starts Dec 16, 2026***
+### BAROSpection - Introduction to Spectroscopy [2026 Fall/Winter course flyer](docs/p4b_flyer.png). Note that this class requires a pre-requisite - Python for Astronomy Seminar.  
+
+### [Add yourself to the waitlist for the Spectroscopy Seminar](https://boyce-astro.org/spectroscopy-sign-up/) ***Class Starts Dec 16th, 2026***
+
+### [Add yourself to the waitlist for the Pre-requisite Python Seminar](https://boyce-astro.org/python-for-astronomy-sign-up/) ***Class Starts Oct 28th, 2026***
+
+### 
 
 ---
 
@@ -12,7 +17,7 @@
 
 <!-- ### [SLACK CHANNEL FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0918TX0SVC)! - Please look here for Q&A -->
 
-### What's New (news from previous session)
+### What's New
 - 061026 - Closing - It was a real pleasure for me to work with you in this version of Intro to Spectroscopy. Later this year (in pilot form) and next year I plan to begin offering a semester long version of the combined Python for Astronomy and BAROSpection seminars. More on this top follow on Slack.  Please publish your final project results there.  Could I also ask that you share your views ajd fedback for the seminar there?  I would appreciate it very much. Kindly, Chandru
 - 061026 - [Final HRD Project Completed. Download results Notebook PDF here.](notebooks/Plot_HRD_with_student_stars_v1.pdf) [Final Session Recording Posted](https://drunarayan.github.io/barospection/#workshop-meeting-and-recording-links)
 - 060726 - [Complete the following steps for plotting your Mystery Stars against a background of Milky Way Stars in the FINAL HRD](final_project_steps.md)
