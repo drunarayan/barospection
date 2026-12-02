@@ -2,7 +2,7 @@
 
 *taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 2. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
-[````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg)
+[````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"}
 
 ![](gaia_observations.png) 
 
