@@ -1,6 +1,7 @@
 ## ***Intro to Spectroscopy*** fall/winter 2026 seminar
 *taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 2. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
+![](gaia_observations.png) 
 ![](barospection.png) 
 
 ### [Add yourself to the waitlist for this Seminar](https://boyce-astro.org/spectroscopy-sign-up/) ***Class Starts Dec 16, 2026***
