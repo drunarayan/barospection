@@ -1,6 +1,6 @@
 ## ***Intro to Spectroscopy*** fall/winter 2026 seminar
 
-*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 2. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
+*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 7. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
 [````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"}
 
@@ -12,11 +12,11 @@
 
 ---
 
-### [SLACK CHANNEL LINK FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0ATVGNRG8N)! - Please look here for Q&A and student contributions
+### [SLACK CHANNEL LINK FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0CMGCXGJSK)! - Please look here for Q&A and student contributions
 
 <!-- ### [SLACK CHANNEL FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0918TX0SVC)! - Please look here for Q&A -->
 
-### What's New (news from previous session)
+### What's New (news from Spring 2026 session)
 - 061026 - Closing - It was a real pleasure for me to work with you in this version of Intro to Spectroscopy. Later this year (in pilot form) and next year I plan to begin offering a semester long version of the combined Python for Astronomy and BAROSpection seminars. More on this top follow on Slack.  Please publish your final project results there.  Could I also ask that you share your views ajd fedback for the seminar there?  I would appreciate it very much. Kindly, Chandru
 - 061026 - [Final HRD Project Completed. Download results Notebook PDF here.](notebooks/Plot_HRD_with_student_stars_v1.pdf) [Final Session Recording Posted](https://drunarayan.github.io/barospection/#workshop-meeting-and-recording-links)
 - 060726 - [Complete the following steps for plotting your Mystery Stars against a background of Milky Way Stars in the FINAL HRD](final_project_steps.md)
@@ -53,7 +53,8 @@ We expect to run for a total of ***8 sessions every Tuesday starting Apr 28, 202
 
 Please bookmark this website for ALL UPDATES.  I will try not to send emails or notifications for any updates.  All materials will show up here.  
 ## Workshop organization & JupyterLab - your own virtual laptop in the sky!
-### [Click here to see Student Intial Star Assignments, Usernames, Status](notebooks/initial_students_usernames.md){:target="_blank"}
+
+<!--  ### [Click here to see Student Intial Star Assignments, Usernames, Status](notebooks/initial_students_usernames.md){:target="_blank"} -->
 
 <!---
 ### [Click here to see Student Submissions](student_solutions/readme.md){:target="_blank"}
@@ -83,12 +84,12 @@ Please bookmark this website for ALL UPDATES.  I will try not to send emails or
 
 ## [References for creating your descriptions about your calibration and assigned stars](references){:target="_blank"}
 
-## Intro to Spectroscopy Notebook Assignments
+## Intro to Spectroscopy Notebook Assignments (being updated ..)
 
 Project|Topics|Notebook|Due Date|Partial Solution|
 ---|---|---|---|---|
-0.0.|First Access to Slack  - Introduce yourself with a short background saying hello to your fellow participants|[Slack](https://briefprograms.slack.com/archives/C0ATVGNRG8N){:target="_blank"} |***```BEFORE Apr 28th```***|None
-0.1.|Hand compute celestial coordinates for your assigned star using Notebook. Make a contribution to Slack about an interesting fact about your assigned star [using wikipedia](https://en.wikipedia.org/w/index.php?search=Astronomy+Vega&title=Special%3ASearch&profile=advanced&fulltext=1&ns0=1)!|[Hand Compute CC](https://boyceastrows.gleeze.com/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdrunarayan%2Fbarospection&branch=gh-pages&urlpath=lab%2Ftree%2Fbarospection%2Fnotebooks%2F00_hand_compute_cc.ipynb?reset){:target="_blank"} [Wiki Search Notebook](https://boyceastrows.gleeze.com/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdrunarayan%2Fbarospection&branch=gh-pages&urlpath=lab%2Ftree%2Fbarospection%2Fnotebooks%2Fwikisearch_target_star.ipynb?reset){:target="_blank"}|***```BEFORE Apr 28th```***|[Solution CSV Download - Verify your answers](https://drunarayan.github.io/barospection/notebooks/data_folder/adjusted_coordinates_student_stars_2026.csv){:target="_blank"}
+0.0.|First Access to Slack  - Introduce yourself with a short background saying hello to your fellow participants|[Slack](https://briefprograms.slack.com/archives/C0ATVGNRG8N){:target="_blank"} |***```BEFORE Dec 16th```***|None
+0.1.|Hand compute celestial coordinates for your assigned star using Notebook. Make a contribution to Slack about an interesting fact about your assigned star [using wikipedia](https://en.wikipedia.org/w/index.php?search=Astronomy+Vega&title=Special%3ASearch&profile=advanced&fulltext=1&ns0=1)!|[Hand Compute CC](https://boyceastrows.gleeze.com/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdrunarayan%2Fbarospection&branch=gh-pages&urlpath=lab%2Ftree%2Fbarospection%2Fnotebooks%2F00_hand_compute_cc.ipynb?reset){:target="_blank"} [Wiki Search Notebook](https://boyceastrows.gleeze.com/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdrunarayan%2Fbarospection&branch=gh-pages&urlpath=lab%2Ftree%2Fbarospection%2Fnotebooks%2Fwikisearch_target_star.ipynb?reset){:target="_blank"}|***```BEFORE Dec 16th```***|[Solution CSV Download - Verify your answers](https://drunarayan.github.io/barospection/notebooks/data_folder/adjusted_coordinates_student_stars_2026.csv){:target="_blank"}
 0.2.|What is JupyterLab - Jupyter Notebooks - Learn Basics|[Intro to Jupyter](https://boyceastrows.gleeze.com/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdrunarayan%2Fbarospection&branch=gh-pages&urlpath=lab%2Ftree%2Fbarospection%2Fnotebooks%2F01_jupyter_notebooks.ipynb?reset){:target="_blank"} | May 5th|[View Only](https://nbviewer.org/github/drunarayan/barospection/blob/gh-pages/notebooks/01_jupyter_notebooks.ipynb?flush_cache=true){:target="_blank"}
 1.|Introduction to coding Python inside JupyterLab|[Intro to Python Part 1](https://boyceastrows.gleeze.com/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdrunarayan%2Fbarospection&branch=gh-pages&urlpath=lab%2Ftree%2Fbarospection%2Fnotebooks%2F02_Python.ipynb?reset){:target="_blank"} |May 5th |[View Only](https://nbviewer.org/github/drunarayan/barospection/blob/gh-pages/notebooks/02_Python.ipynb){:target="_blank"}
 2.|Install the RSpec Application on your Windows system for analysis of your star spectra. Please include word "BAROspection" in the form for download |[RSpec download & Install](https://rspec-astro.com/setupdownload/){:target="_blank"} | May 5th| None
@@ -102,17 +103,17 @@ Project|Topics|Notebook|Due Date|Partial Solution|
 
 
 
-## Workshop Meeting and Recording Links 
+## Workshop Meeting and Recording Links (being updated ..)
 
 Item|Status|Date|Topic|Google Meet Link|Google Recording Link
 ---|---|---|---|---|---
-1a|Posted|[Tue, Apr 28, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-04-28_18.30_America.Los_Angeles?forget=1)|Intro to Spectroscopy & Informal/Friendly Walkthrough of RSpec by Mr. Tom Field|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1JqFodtw0GMF0bZZgYquSSvQr1s-Njwdl/view?usp=sharing){:target="_blank"}
-1b|Posted|[Tue, Apr 28, 2026 8:00 - 11:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-04-28_20.00_America.Los_Angeles?forget=1)|OPTIONAL - ````Obtain YOUR OWN LIVE Spectra from BARO telescope````|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1BqArLooSlAklFcW1VrZQEUCrZZyweiD5/view?usp=sharing){:target="_blank"}
-2|Posted|[Tue, May 05, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-05-05_18.30_America.Los_Angeles?forget=1)|Light & Matter. Absorption & Emission Spectra & Types of Spectroscopy|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1f09WeNKieZg8FtoIB8Hitx7Rcza0V4iD/view?usp=sharing){:target="_blank"}
-3|Posted|[Tue, May 12, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-05-12_18.30_America.Los_Angeles?forget=1)|Star Type Classifications and RSpec analysis of BARO Mystery spectra|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/107uJbiBlNEtzXSVSpHunA407f03EUiFW/view?usp=sharing){:target="_blank"}
-4|Posted|Tue, May 19 - **NO LIVE SESSION TODAY!**|[NO GOOGLE MEETING TODAY - UNWELL](missing_session.html)| [Continue your work on Mystery Star Project and Open Cluster HRD project](https://drunarayan.github.io/barospection/#whats-new)|
-5|Posted|Tue, May 26 - **NO LIVE SESSION TODAY!**|NO GOOGLE MEETING TODAY| [Continue your work on Mystery Star Project and Open Cluster HRD project](https://drunarayan.github.io/barospection/#whats-new)|
-6|Posted|[Tue, Jun 02, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-06-02_18.30_America.Los_Angeles?forget=1)| OPEN CLUSTER HRD with Student Stars |[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/17zGKaR20KktVEHfY7Y4DPyvOHa5PrvXu/view?usp=sharing)
-7|Posted|[Tue, Jun 09, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-06-09_18.30_America.Los_Angeles?forget=1)|OPTIONAL - Share our final results by sharing our published data in Jupyter Notebooks|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1xlJgm6nBMJp8FtjoOs6gGnAUvzGrGOqE/view?usp=sharing)
+1a|Upcoming|[Wed, Dec 16, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-16_18.30_America.Los_Angeles?forget=1)|Intro to Spectroscopy & Informal/Friendly Walkthrough of RSpec by Mr. Tom Field|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1JqFodtw0GMF0bZZgYquSSvQr1s-Njwdl/view?usp=sharing){:target="_blank"}
+1b|Upcoming|[Wed, Dec 16, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-16_18.30_America.Los_Angeles?forget=1)|OPTIONAL - ````Obtain YOUR OWN LIVE Spectra from BARO telescope````|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1BqArLooSlAklFcW1VrZQEUCrZZyweiD5/view?usp=sharing){:target="_blank"}
+2|Upcoming|[Wed, Dec 23, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-23_18.30_America.Los_Angeles?forget=1)|Light & Matter. Absorption & Emission Spectra & Types of Spectroscopy|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1f09WeNKieZg8FtoIB8Hitx7Rcza0V4iD/view?usp=sharing){:target="_blank"}
+3|Upcoming|[Wed, Dec 30, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-30_18.30_America.Los_Angeles?forget=1)|Star Type Classifications and RSpec analysis of BARO Mystery spectra|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/107uJbiBlNEtzXSVSpHunA407f03EUiFW/view?usp=sharing){:target="_blank"}
+4|Upcoming|[Wed, Jan 06, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2027-01-06_18.30_America.Los_Angeles?forget=1)| [Continue your work on Mystery Star Project and Open Cluster HRD project](https://drunarayan.github.io/barospection/#whats-new)|
+5|Upcoming|[Wed, Jan 13, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2027-01-13_18.30_America.Los_Angeles?forget=1)|NO GOOGLE MEETING TODAY| [Continue your work on Mystery Star Project and Open Cluster HRD project](https://drunarayan.github.io/barospection/#whats-new)|
+6|Upcoming|[Wed, Jan 20, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2027-01-20_18.30_America.Los_Angeles?forget=1)|NO GOOGLE MEETING TODAY| [Continue your work on Mystery Star Project and Open Cluster HRD project](https://drunarayan.github.io/barospection/#whats-new)| OPEN CLUSTER HRD with Student Stars |[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/17zGKaR20KktVEHfY7Y4DPyvOHa5PrvXu/view?usp=sharing)
+7|Upcoming|[Wed, Jan 27, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2027-01-27_18.30_America.Los_Angeles?forget=1)|NO GOOGLE MEETING TODAY| [Continue your work on Mystery Star Project and Open Cluster HRD project](https://drunarayan.github.io/barospection/#whats-new)|OPTIONAL - Share our final results by sharing our published data in Jupyter Notebooks|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1xlJgm6nBMJp8FtjoOs6gGnAUvzGrGOqE/view?usp=sharing)
 
 
