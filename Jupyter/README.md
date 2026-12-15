@@ -10,6 +10,10 @@ You will be accessing your own 'virtual laptop' hosted on a Google virtual machi
 
 ### Create your JupyterLab Password for use later!
 
-You will be logging into JupyterHub for getting workshop materials and creating your own Jupyter Notebooks.  If you have registered, your username has been created. Your username will be ```<your first name>.``` followed by the word ```p4b```. For instance, my username would be ```chandru.p4b```. ***See & use the created usernames below. The first time you log in, create and type in any password you make up yourself.***  That will become your actual password for this JupyterHub - please try not to forget it.  If you do, email me at drunarayan@gmail.com, I will reset it.  Please see created usernames below.
+You will be logging into JupyterHub for getting workshop materials and creating your own Jupyter Notebooks.  If you have registered, your username has been created. Your username will be ```<your first name>.<your last name>.p4b```. For instance, my username would be ```chandru.narayan.p4b```. ***See & use the created usernames for 2026 Winter Session below. The first time you log in, create and type in any password you make up yourself.***  That will become your actual password for this JupyterHub - please try not to forget it.  If you do, email me at drunarayan@gmail.com, I will reset it.  Please see created usernames below.
 
+<!--  ### [Click here to see Student Intial Star Assignments, Usernames, Status](notebooks/initial_students_usernames.md){:target="_blank"} -->
+
+### [Click here to get login information, Status](../Jupyter/student_username.md){:target="_blank"}
+### [Click here to test your first login password instructions are above](https://boyceastrows.gleeze.com/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdrunarayan%2Fbarospection&branch=gh-pages&urlpath=lab%2Ftree%2Fbarospection%2Fnotebooks%2F01_jupyter_notebooks.ipynb?reset){:target="_blank"}
 

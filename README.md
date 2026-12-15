@@ -1,6 +1,6 @@
 ## ***Intro to Spectroscopy*** fall/winter 2026 seminar
 
-*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 7. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
+*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 14. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
 [````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"}
 
@@ -14,8 +14,11 @@
 
 ### [SLACK CHANNEL LINK FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0CMGCXGJSK)! - Please look here for Q&A and student contributions
 
+### What's New (Winter 2026 session)
+- 121426 - [Check your Seminar participation Status and username for login](./Jupyter/README.md)
 <!-- ### [SLACK CHANNEL FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0918TX0SVC)! - Please look here for Q&A -->
 
+<!-- >
 ### What's New (news from Spring 2026 session)
 - 061026 - Closing - It was a real pleasure for me to work with you in this version of Intro to Spectroscopy. Later this year (in pilot form) and next year I plan to begin offering a semester long version of the combined Python for Astronomy and BAROSpection seminars. More on this top follow on Slack.  Please publish your final project results there.  Could I also ask that you share your views ajd fedback for the seminar there?  I would appreciate it very much. Kindly, Chandru
 - 061026 - [Final HRD Project Completed. Download results Notebook PDF here.](notebooks/Plot_HRD_with_student_stars_v1.pdf) [Final Session Recording Posted](https://drunarayan.github.io/barospection/#workshop-meeting-and-recording-links)
@@ -34,7 +37,7 @@
 - 042826 - [***````Added LIVE spectral imaging session April 28th 8:00 PM Pacific````***](#workshop-meeting-and-recording-links)
 - 042526 - [***````Complete the Slack & Hand Compute CC assignments ahead of April 28th````***](https://drunarayan.github.io/barospection/#python-for-spectroscopy-course-content-notebooks--assignments)
 - 042426 - *wide-ranging content updates and Jupyter notebooks for Spring 2026 BAROSpection seminar*.
-
+-->
 
 The ````BAROSpection - Intro to Spectroscopy (p4b)```` seminar will cover topics in Fundamentals of Spectroscopy. The prerequisite for this seminar is ````Python for Astronomy (p4a)```` seminar or a working knowledge of Fundamentals of Astronomy and use of Python to access and plot scientific data. The additional goal of this course is to teach critical college and research skills that you will need as a student & professional, motivated student, researcher or hobbiyist. We will attempt to develop these skills primarily on Spectroscopy related topics as you clearly are astro enthusiasts!  The primary audience for this course are advanced High/Middle School, College students, Hobbyists or Early Career Researchers. We also care about accessibility of these resources across student communities who may be underrepresented and of a diverse socio economic background. We hope to keep these resources free and open for use as much as possible to anyone who may be interested.  Please contact me at drunarayan@gmail.com if you would like to learn more about this course.
 
