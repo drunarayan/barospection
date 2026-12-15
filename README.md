@@ -106,7 +106,7 @@ Project|Topics|Notebook|Due Date|Partial Solution|
 
 
 
-## Workshop Meeting and Recording Links (being updated ..)
+## Workshop Meeting and Recording Links
 
 Item|Status|Date|Topic|Google Meet Link|Google Recording Link
 ---|---|---|---|---|---
