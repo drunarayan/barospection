@@ -1,6 +1,6 @@
 ## ***Intro to Spectroscopy*** fall/winter 2026 seminar
 
-*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 14. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
+*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 15. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
 [````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"}
 
