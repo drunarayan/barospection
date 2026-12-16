@@ -16,4 +16,5 @@ You will be logging into JupyterHub for getting workshop materials and creating 
 
 ### [Click here to get login information, Status](../Jupyter/student_username.md){:target="_blank"}
 ### [Click here to test your first login password instructions are above](https://boyceastrows.gleeze.com/hub/user-redirect/git-pull?repo=https%3A%2F%2Fgithub.com%2Fdrunarayan%2Fbarospection&branch=gh-pages&urlpath=lab%2Ftree%2Fbarospection%2Fnotebooks%2F01_jupyter_notebooks.ipynb?reset){:target="_blank"}
+### [Please complete Slack Jupyter Notebook Projects 0.0, 0.1 & 0.2 ahead of first class Wednesday Dec 16th Pacific Time](### [Click here to test your first login password instructions are above](https://drunarayan.github.io/barospection/#intro-to-spectroscopy-notebook-assignments-being-updated-)
 

@@ -1,6 +1,6 @@
 ## ***Intro to Spectroscopy*** fall/winter 2026 seminar
 
-*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 15. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
+*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 16. ````Note: website updates in progress````) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
 [````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"}
 
@@ -15,6 +15,7 @@
 ### [SLACK CHANNEL LINK FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0CMGCXGJSK)! - Please look here for Q&A and student contributions
 
 ### What's New (Winter 2026 session)
+- 121626 - [Please complete Slack & Jupyter Notebook Projects 0.0, 0.1 & 0.2 ahead of first class Wednesday Dec 16th 6:30 PM Pacific Time](https://drunarayan.github.io/barospection/#intro-to-spectroscopy-notebook-assignments-being-updated-)
 - 121426 - [Check your Seminar participation Status and username for login](./Jupyter/README.md)
 - 121426 - [Test your Login and do the JupyterLab exercise now if you can!](./Jupyter/#click-here-to-test-your-first-login-password-instructions-are-above)
 <!-- ### [SLACK CHANNEL FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0918TX0SVC)! - Please look here for Q&A -->
@@ -88,7 +89,7 @@ Please bookmark this website for ALL UPDATES.  I will try not to send emails or
 
 ## [References for creating your descriptions about your calibration and assigned stars](references){:target="_blank"}
 
-## Intro to Spectroscopy Notebook Assignments (being updated ..)
+## Intro to Spectroscopy Notebook Assignments
 
 Project|Topics|Notebook|Due Date|Partial Solution|
 ---|---|---|---|---|
