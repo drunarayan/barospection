@@ -15,7 +15,7 @@
 ### [SLACK CHANNEL LINK FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0CMGCXGJSK)! - Please look here for Q&A and student contributions
 
 ### What's New (Winter 2026 session)
-- 121626 - [Please complete Slack & Jupyter Notebook Projects 0.0, 0.1 & 0.2 ahead of first class Wednesday Dec 16th 6:30 PM Pacific Time](https://drunarayan.github.io/barospection/#intro-to-spectroscopy-notebook-assignments-being-updated-)
+- 121626 - [Please complete Slack & Jupyter Notebook Projects 0.0, 0.1 & 0.2 ahead of first class Wednesday Dec 16th 6:30 PM Pacific Time](https://drunarayan.github.io/barospection/#intro-to-spectroscopy-presentation-content)
 - 121426 - [Check your Seminar participation Status and username for login](./Jupyter/README.md)
 - 121426 - [Test your Login and do the JupyterLab exercise now if you can!](./Jupyter/#click-here-to-test-your-first-login-password-instructions-are-above)
 <!-- ### [SLACK CHANNEL FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0918TX0SVC)! - Please look here for Q&A -->
