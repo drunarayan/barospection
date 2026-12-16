@@ -16,6 +16,7 @@
 
 ### What's New (Winter 2026 session)
 - 121426 - [Check your Seminar participation Status and username for login](./Jupyter/README.md)
+- 121426 - [Test your Login and do the JupyterLab exercise now if you can!](./Jupyter/#click-here-to-test-your-first-login-password-instructions-are-above)
 <!-- ### [SLACK CHANNEL FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0918TX0SVC)! - Please look here for Q&A -->
 
 <!-- >
