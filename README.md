@@ -1,6 +1,6 @@
 ## ***Intro to Spectroscopy*** fall/winter 2026 seminar
 
-*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 17. 2026) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
+*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 23. 2026) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
 [````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"}
 
@@ -11,6 +11,7 @@
 ### [SLACK CHANNEL LINK FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0CMGCXGJSK)! - Please look here for Q&A and student contributions
 
 ### What's New (Winter 2026 session)
+- 122326 - [````Is your Jupyter Gogle VM not responding? Start it here!````](https://drunarayan.github.io/tms/wake-vm/){:target="_blank"}. You will need a password for this. Look for in a pinned note in the [class Slack channel]((https://briefprograms.slack.com/archives/C0CMGCXGJSK)).  You can find pinned note by clicking the ***Pins*** menu at the top of the class Slack channel.
 - 121626 - [First Session recording posted](https://drunarayan.github.io/barospection/#workshop-meeting-and-recording-links)
 - 121626 - [Please complete Slack & Jupyter Notebook Projects 0.0, 0.1 & 0.2 ahead of first class Wednesday Dec 16th 6:30 PM Pacific Time](https://drunarayan.github.io/barospection/#intro-to-spectroscopy-presentation-content)
 - 121426 - [Check your Seminar participation Status and username for login](./Jupyter/README.md)
@@ -69,6 +70,7 @@ Please bookmark this website for ALL UPDATES.  I will try not to send emails or
 
 ### [Click here to read about the BAROSpection workshop Infrastructure](notebooks/barospection_workshop_infrastructure.md){:target="_blank"}
 
+* [````Is your Jupyter Gogle VM not responding? Start it here!````](https://drunarayan.github.io/tms/wake-vm/){:target="_blank"}. You will need a password for this. Look for in a pinned note in the [class Slack channel]((https://briefprograms.slack.com/archives/C0CMGCXGJSK)).  You can find pinned note by clicking the ***Pins*** menu at the top of the class Slack channel.
 * [Access Online OpenStax Astronomy Textbook here](https://openstax.org/books/astronomy-2e/pages/1-introduction){:target="_blank"}
 * Complete Project 0.1, 0.2, 0.3: First Login to Jupyter & Slack and other introductory assignments which should be available for you to create your first lines of code in Markdown & Python for this class.  I encourage you to click each of the Project Project 0.1, 0.2, 0.3 Notebooks below, *login with your username and password as identified in the previous paragraphs*. See if you can complete these ahead of our first 2 introductory sessions!  
 * ***```Especially, if you complete Project 0.1 Hand Compute CC we will image your own assigned star LIVE v1a the BARO telescope on the night of the first class session```***!
