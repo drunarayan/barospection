@@ -1,6 +1,6 @@
 ## ***Intro to Spectroscopy*** fall/winter 2026 seminar
 
-*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 23. 2026) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
+*taught for BRIEF Boyce Astro Foundation by Chandru Narayan. (updated Dec 25. 2026) - email chandru [drunarayan@gmail.com](email://drunarayan@gmail.com) if you have any questions about the seminar*.
 
 [````new esa video````](https://www.youtube.com/watch?v=ke460IeOaFg){:target="_blank"}
 
@@ -11,6 +11,7 @@
 ### [SLACK CHANNEL LINK FOR ALL COMMUNICATIONS](https://briefprograms.slack.com/archives/C0CMGCXGJSK)! - Please look here for Q&A and student contributions
 
 ### What's New (Winter 2026 session)
+- 123626 - [Session recording posted](https://drunarayan.github.io/barospection/#workshop-meeting-and-recording-links)
 - 122326 - [````Is your Jupyter Gogle VM not responding? Start it here!````](https://drunarayan.github.io/tms/wake-vm/){:target="_blank"}. You will need a password for this. Look for in a pinned note in the [class Slack channel]((https://briefprograms.slack.com/archives/C0CMGCXGJSK)).  You can find pinned note by clicking the ***Pins*** menu at the top of the class Slack channel.
 - 121626 - [First Session recording posted](https://drunarayan.github.io/barospection/#workshop-meeting-and-recording-links)
 - 121626 - [Please complete Slack & Jupyter Notebook Projects 0.0, 0.1 & 0.2 ahead of first class Wednesday Dec 16th 6:30 PM Pacific Time](https://drunarayan.github.io/barospection/#intro-to-spectroscopy-presentation-content)
@@ -112,9 +113,9 @@ Project|Topics|Notebook|Due Date|Partial Solution|
 
 Item|Status|Date|Topic|Google Meet Link|Google Recording Link
 ---|---|---|---|---|---
-1a|Upcoming|[Wed, Dec 16, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-16_18.30_America.Los_Angeles?forget=1)|Intro to Spectroscopy & Informal/Friendly Walkthrough of RSpec by Mr. Tom Field|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1FFvB_JUzjeOLnPaZP5jZ1M6zSPdPDWuU/view?usp=sharing)
-1b|Upcoming|[Wed, Dec 16, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-16_18.30_America.Los_Angeles?forget=1)|OPTIONAL - ````Obtain YOUR OWN LIVE Spectra from BARO telescope````|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1FFvB_JUzjeOLnPaZP5jZ1M6zSPdPDWuU/view?usp=sharing)
-2|Upcoming|[Wed, Dec 23, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-23_18.30_America.Los_Angeles?forget=1)|Light & Matter. Absorption & Emission Spectra & Types of Spectroscopy|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|Google Meet Recording TBA
+1a|Complete|[Wed, Dec 16, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-16_18.30_America.Los_Angeles?forget=1)|Intro to Spectroscopy & Informal/Friendly Walkthrough of RSpec by Mr. Tom Field|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1FFvB_JUzjeOLnPaZP5jZ1M6zSPdPDWuU/view?usp=sharing)
+1b|Complete|[Wed, Dec 16, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-16_18.30_America.Los_Angeles?forget=1)|OPTIONAL - ````Obtain YOUR OWN LIVE Spectra from BARO telescope````|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1FFvB_JUzjeOLnPaZP5jZ1M6zSPdPDWuU/view?usp=sharing)
+2|Complete|[Wed, Dec 23, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-23_18.30_America.Los_Angeles?forget=1)|Light & Matter. Absorption & Emission Spectra & Types of Spectroscopy|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|[Google Meet Recording](https://drive.google.com/file/d/1ozTTi38v6yBsYKZZXfac80inkXwo0NE1/view?usp=sharing)
 3|Upcoming|[Wed, Dec 30, 2026 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2026-12-30_18.30_America.Los_Angeles?forget=1)|Star Type Classifications and RSpec analysis of BARO Mystery spectra|[Google Meet link](https://meet.google.com/hwo-ttfv-smv)|Google Meet Recording TBA
 4|Upcoming|[Wed, Jan 06, 2027 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2027-01-06_18.30_America.Los_Angeles?forget=1)| [Continue your work on Mystery Star Project and Open Cluster HRD project](https://drunarayan.github.io/barospection/#whats-new)|
 5|Upcoming|[Wed, Jan 13, 2027 6:30 - 8:00 PM Pacific Time - Click to convert to your timezone!](https://www.inyourowntime.zone/2027-01-13_18.30_America.Los_Angeles?forget=1)|[Continue your work on Mystery Star Project and Open Cluster HRD project](https://drunarayan.github.io/barospection/#whats-new)| |
